@@ -1,0 +1,15 @@
+﻿{
+  "name": "lab-agile-planning-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "main": "mongo_connect.js",
+  "type": "commonjs",
+  "scripts": {
+    "connect": "node mongo_connect.js",
+    "query": "node mongo_query.js",
+    "query1": "node mongo_query_1.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.7.0"
+  }
+}
